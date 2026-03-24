@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", serif;
+  --animate-gradient-x: gradient-x 3s ease infinite;
+
+  @keyframes gradient-x {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 10px;
+  border: 2px solid #0d1117;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
+}
+
+.day-mode {
+  color: #000000 !important;
+}
+
+.night-mode {
+  color: #ffffff !important;
+}
+
+/* Override Tailwind text color classes in day mode */
+.day-mode .text-white, 
+.day-mode .text-gray-400, 
+.day-mode .text-gray-300,
+.day-mode .text-gray-200,
+.day-mode .text-gray-100,
+.day-mode .text-gray-500,
+.day-mode .text-slate-400,
+.day-mode .text-zinc-400 {
+  color: #000000 !important;
+}
+
+/* Override Tailwind background classes in day mode */
+.day-mode .bg-black\/40 {
+  background-color: rgba(255, 255, 255, 0.6) !important;
+}
+.day-mode .bg-black\/60 {
+  background-color: rgba(255, 255, 255, 0.8) !important;
+}
+.day-mode .border-white\/10 {
+  border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Override Tailwind text color classes in night mode */
+.night-mode .text-black, 
+.night-mode .text-gray-800, 
+.night-mode .text-gray-900,
+.night-mode .text-slate-900,
+.night-mode .text-zinc-900 {
+  color: #ffffff !important;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
